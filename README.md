@@ -311,5 +311,5 @@ Feito para ajudar estudantes a conquistarem sua primeira habilitação. 🇧🇷
 <br>
 
 ⭐ **Gostou? Dê uma estrela no repositório!** ⭐
-MAIS EM BREVE...
+
 </div>
